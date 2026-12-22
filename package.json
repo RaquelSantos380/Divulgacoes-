@@ -1,0 +1,14 @@
+{
+  "name": "divulgacoes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Publicador agendado de uma mensagem para grupos WhatsApp selecionados.",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/index.js", "check": "node --check src/index.js" },
+  "dependencies": {
+    "baileys": "7.2.2",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
